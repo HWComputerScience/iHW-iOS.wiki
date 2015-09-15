@@ -22,5 +22,8 @@ Upper School: ``http://ihwapp.com/day/u/YEAR/MONTH/DATE``
 Middle School: ``http://ihwapp.com/day/m/YEAR/MONTH/DATE``  
   
 ###Infocenter View  
+Replace ``LOCATION`` with the location of the infocenter you wish to display.
 Upper School: ``http://ihwapp.com/infocenter/u``  
+Upper School with Location: ``http://www.ihwapp.com/infocenter/u?loc=u_LOCATION``
 Middle School: ``http://ihwapp.com/infocenter/m``  
+Middle School with Location: ``http://www.ihwapp.com/infocenter/m?loc=m_LOCATION``
